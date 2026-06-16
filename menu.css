@@ -1,0 +1,148 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0d0d0d;
+    color: rgb(248, 244, 244);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #151515;
+    border-bottom: 2px solid #ff9f00;
+
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+}
+
+.logo h1 {
+    font-size: 25px;
+    font-weight: bold;
+    color: #ff9f00;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff9f00;
+}
+
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background-color: #0d0d0d;
+    background-blend-mode: darken;
+    
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+
+.topup-section {
+    padding: 30px 60px;
+    background-color: #121212;
+}
+
+.topup-section h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.game-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 25px;
+}
+
+.game-card {
+    background: #1a1a1a;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.game-card img {
+    width: 100%;
+    border-bottom: 0;
+}
+
+.game-card p {
+    padding: 12px;
+    font-size: 16px;
+}
+
+.game-card:hover {
+    transform: scale(1.05);
+    background: #222;
+}
+nav {
+    margin-bottom: 0;
+}
+
+.hero {
+    margin-top: 0;
+    padding-top: 0;
+}
+.banner {
+    position: relative;
+    text-align: center;
+    color: white;
+}
+.hero {
+    margin-top: 10px;
+}
+.topup-section {
+    margin-top: 0px;
+}
+.card-akun{
+    background:#1a1a1a;
+    color:#fff;
+    border:none;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(255,140,0,.25);
+    transition:.3s;
+}
+.card-akun:hover{
+    transform:translateY(-6px) scale(1.02);
+}
+.card-akun p{
+    color:#ccc;
+}
+.badge-custom{
+    position:absolute;
+    top:10px;
+    right:10px;
+}

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFone Store - Top Up & Joki Game</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="menu.css">
+    <link rel="stylesheet" href="Jokigame.css">
+    <link rel="stylesheet" href="footer.css">
+
+    <style>
+        body {
+            background: #0f0f0f;
+            color: #fff;
+        }
+
+        .banner {
+            height: 300px;
+            background: linear-gradient(rgba(0, 0, 0, .7), rgba(0, 0, 0, .7)), url('img/banner1.jpg');
+            background-size: cover;
+            background-position: center;
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: #fff;
+        }
+
+        .card-akun {
+            background: #1a1a1a;
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(255, 165, 0, 0.15);
+            transition: 0.3s;
+        }
+
+        .card-akun:hover {
+            transform: translateY(-6px) scale(1.02);
+        }
+
+        .card-akun p {
+            color: #ccc;
+        }
+
+        .badge-custom {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+        }
+
+        .btn-warning {
+            background: #ff8c00;
+            border: none;
+            color: #000;
+            font-weight: 600;
+        }
+
+        .btn-warning:hover {
+            background: #ffa733;
+            color: #000;
+        }
+
+        .btn-outline-warning {
+            color: #ff8c00;
+            border-color: #ff8c00;
+        }
+
+        .btn-outline-warning:hover {
+            background: #ff8c00;
+            color: #000;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">
+            <img src="c:\Users\Hype G12\Downloads\AFone Ganteng.jpg" alt="">
+            <h1>AFone Store</h1>
+        </div>
+        <ul>
+            <li><a href="menu.html">Beranda</a></li>
+            <li><a href="TopUp.html">Top Up</a></li>
+            <li><a href="Jokigame.html">Joki Game</a></li>
+            <li><a href="Beliakun.html">Beli Akun</a></li>
+            <li><a href="tentangkami.html">Tentang Kami</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+        </ul>
+    </nav>
+
+    <div class="container my-3">
+
+        <!-- BANNER -->
+        <div class="banner mb-4">
+            <div>
+                <h1 class="fw-bold text-warning">BELI AKUN GAME</h1>
+                <p>Akun siap pakai • Aman • Bergaransi • Murah</p>
+                <a href="https://wa.me/081949351883" class="btn btn-warning">Chat Admin</a>
+            </div>
+        </div>
+
+        <!-- FILTER -->
+        <div class="text-center mb-3">
+            <button class="btn btn-outline-warning btn-sm">Semua</button>
+            <button class="btn btn-outline-warning btn-sm">Mobile Legends</button>
+            <button class="btn btn-outline-warning btn-sm">Free Fire</button>
+            <button class="btn btn-outline-warning btn-sm">PUBG</button>
+        </div>
+
+        <!-- LIST AKUN -->
+        <div class="row g-4">
+
+            <!-- ML 1 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card card-akun position-relative">
+                    <span class="badge bg-danger badge-custom">BEST SELLER</span>
+                    <img src="https://i.pinimg.com/736x/be/49/91/be4991ae55539c4c97d63f7587f22bab.jpg" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Akun Mobile Legends</h5>
+                        <p class="mb-1">Skin Gojo</p>
+                        <p class="mb-1">Rank: Mythic 43</p>
+                        <h5 class="text-warning fw-bold">Rp 500.000</h5>
+                        <a href="https://wa.me/081949351883" class="btn btn-warning w-100 mt-2">Order Sekarang</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ML 2 -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card card-akun position-relative">
+                    <span class="badge bg-primary badge-custom">PROMO</span>
+                    <img src="https://i.pinimg.com/736x/23/8d/51/238d5107648854af7bdf61308b5f1f60.jpg" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Akun Imo Murah</h5>
+                        <p class="mb-1">Skin Haya Lucky Box</p>
+                        <p class="mb-1">Rank: Mythical Immortal 140</p>
+                        <h5 class="text-warning fw-bold">Rp 600.000</h5>
+                        <a href="https://wa.me/081949351883" class="btn btn-warning w-100 mt-2">Order Sekarang</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FF -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card card-akun position-relative">
+                    <span class="badge bg-success badge-custom">READY</span>
+                    <img src="https://i.pinimg.com/736x/8d/95/47/8d95471558f3ffb118a260e467c20672.jpg" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Akun Free Fire Sultan</h5>
+                        <p class="mb-1">Full Evo Gun Max </p>
+                        <p class="mb-1">Bundle Langka</p>
+                        <h5 class="text-warning fw-bold">Rp 900.000</h5>
+                        <a href="https://wa.me/081949351883" class="btn btn-warning w-100 mt-2">Order Sekarang</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PUBG -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card card-akun position-relative">
+                    <span class="badge bg-info badge-custom">HOT</span>
+                    <img src="https://i.pinimg.com/1200x/52/97/5c/52975cf9ae41940e2af107ffd7161de7.jpg" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Akun PUBG Premium</h5>
+                        <p class="mb-1">M4 Glacier</p>
+                        <p class="mb-1">Outfit Rare</p>
+                        <h5 class="text-warning fw-bold">Rp 500.000</h5>
+                        <a href="https://wa.me/081949351883" class="btn btn-warning w-100 mt-2">Order Sekarang</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- EFOOTBALL -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card card-akun position-relative">
+                    <span class="badge bg-success badge-custom">READY</span>
+                    <img src="https://i.pinimg.com/1200x/ed/39/46/ed3946881ef29bf468548e0392b87e76.jpg" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Akun Efootball</h5>
+                        <p class="mb-1">Blitz curler</p>
+                        <p class="mb-1">Messi 108</p>
+                        <h5 class="text-warning fw-bold">Rp 800.000</h5>
+                        <a href="https://wa.me/081949351883" class="btn btn-warning w-100 mt-2">Order Sekarang</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ROBLOX -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card card-akun position-relative">
+                    <span class="badge bg-primary badge-custom">PROMO</span>
+                    <img src="c:\Users\Hype G12\OneDrive\Pictures\Screenshot\Screenshot 2026-02-05 044255.png" class="card-img-top" style="height:200px; object-fit:cover;">
+                    <div class="card-body text-center">
+                        <h5 class="fw-bold">Akun Roblox Voice chat</h5>
+                        <p class="mb-1">Item langka </p>
+                        <p class="mb-1">Fish It level 1000</p>
+                        <h5 class="text-warning fw-bold">Rp 400.000</h5>
+                        <a href="https://wa.me/081949351883" class="btn btn-warning w-100 mt-2">Order Sekarang</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <h2>AFone Store</h2>
+                <p>Top Up & Joki Game Terpercaya</p>
+            </div>
+
+            <div class="footer-info">
+                <p><b>Alamat:</b><br>
+                    BTN Mavila Rengganis, Bajur, Labuapi, Lombok Barat, NTB</p>
+
+                <p><b>Kontak:</b><br>
+                    <a href="https://wa.me/081949351883" target="_blank">📱 0819-4935-1883</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-copy">
+            © 2026 AFone Store — All Rights Reserved
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
